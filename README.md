@@ -2,9 +2,9 @@
 
 ### Aspiring Software Developer | Laravel & React | Python & AI/ML Enthusiast
 
-I'm a Diploma student in Cloud Computing & Big Data, passionate about building practical software applications and learning new technologies.
+I'm a Diploma student in Cloud Computing & Big Data, passionate about building practical software applications and continuously improving my development skills.
 
-- 🔭 Currently building full-stack applications using **Laravel, REST APIs, React and MySQL**
+- 🔭 Currently building applications using **Laravel, REST APIs, React and MySQL**
 - 🌱 Learning **React.js, Python, Machine Learning and AI**
 - 💻 Interested in **Backend Development, Full-Stack Development and AI**
 - 📍 Based in Ahmedabad, Gujarat, India
@@ -16,47 +16,61 @@ I'm a Diploma student in Cloud Computing & Big Data, passionate about building p
 
 ### Languages & Frameworks
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=php,laravel,python,js,react,html,css,tailwind](https://skillicons.dev/icons?i=php,laravel,python,js,react,html,css,tailwind)" />
-\</p>
+![Tech Stack](https://skillicons.dev/icons?i=php,laravel,python,js,react,html,css,tailwind)
 
 ### Database & Tools
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,git,github,vscode,postman](https://skillicons.dev/icons?i=mysql,git,github,vscode,postman)" />
-\</p>
+![Tools](https://skillicons.dev/icons?i=mysql,git,github,vscode,postman)
 
 ---
 
-## 🚀 Featured Projects
+# 💻 PHP & Laravel Projects
 
-### [TaskFlow](https://github.com/ummermemon/taskflow)
+### 🔹 [TaskFlow](https://github.com/ummermemon/taskflow)
 
-A full-stack task management application built using Laravel REST API and React.js.
+A full-stack task management application featuring a Laravel REST API backend and React.js frontend.
 
 **Tech Stack:** Laravel · React.js · MySQL · REST API
 
-### [Inventory Management System](https://github.com/ummermemon/inventory-management-system)
+---
 
-A simple inventory management system for managing products, categories and inventory data.
+### 🔹 [Inventory Management System](https://github.com/ummermemon/inventory-management-system)
+
+A lightweight inventory management application for managing products, categories and inventory operations.
 
 **Tech Stack:** PHP · Laravel · MySQL · Blade
 
-### [Heart Disease Prediction](https://github.com/ummermemon/heart-disease-prediction)
+---
 
-A machine learning project that predicts the possibility of heart disease using a trained neural network.
+### 🔹 MediSwift *(Coming Soon)*
 
-**Tech Stack:** Python · PyTorch · NumPy · Pandas · Machine Learning
+A smart healthcare and medicine delivery platform designed to connect patients, doctors, pharmacies and delivery partners.
 
-### [Air Quality Index Prediction](https://github.com/ummermemon/air-quality-index-prediction)
+**Tech Stack:** Laravel · React.js · MySQL · REST API
+
+---
+
+# 🤖 AI & Machine Learning Projects
+
+### 🔹 [Heart Disease Prediction](https://github.com/ummermemon/heart-disease-prediction)
+
+A machine learning application that predicts heart disease using a trained artificial neural network.
+
+**Tech Stack:** Python · PyTorch · NumPy · Pandas · Deep Learning
+
+---
+
+### 🔹 [Air Quality Index Prediction](https://github.com/ummermemon/air-quality-index-prediction)
 
 A machine learning project that predicts air quality using environmental pollutant data.
 
 **Tech Stack:** Python · Scikit-learn · Pandas · Machine Learning
 
-### [Next Word Prediction](https://github.com/ummermemon/next-word-prediction-model)
+---
 
-A deep learning project that predicts the next word based on the previous sequence of text.
+### 🔹 [Next Word Prediction](https://github.com/ummermemon/next-word-prediction-model)
+
+A deep learning NLP project that predicts the next word based on a sequence of previous words.
 
 **Tech Stack:** Python · TensorFlow/Keras · NLP · LSTM
 
@@ -74,7 +88,7 @@ A deep learning project that predicts the next word based on the previous sequen
 
 ## 🤝 Connect With Me
 
-\<p>   \<a href="[https://github.com/ummermemon](https://github.com/ummermemon)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/](https://www.linkedin.com/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ummermemon)
 
 ---
 
