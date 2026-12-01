@@ -1,14 +1,14 @@
 # Hi, I'm Ummer Memon 👋
 
-### Aspiring Software Developer | Laravel & React | Python & AI/ML Enthusiast
+### Aspiring Software & AI Developer
 
 I'm a Diploma student in Cloud Computing & Big Data, passionate about building practical software applications and continuously improving my development skills.
 
 - 🔭 Currently building applications using **Laravel, REST APIs, React and MySQL**
-- 🌱 Learning **React.js, Python, Machine Learning and AI**
-- 💻 Interested in **Backend Development, Full-Stack Development and AI**
+- 🌱 Learning **AI, Generative AI, Agnetic AI, etc.**
+- 💻 Interested in **AI and Software Development**
 - 📍 Based in Ahmedabad, Gujarat, India
-- 🎯 Looking for **Software Development Internships and Fresher Opportunities**
+- 🎯 Looking for **Software Development and AI/ML Internships and Fresher Opportunities**
 
 ---
 
@@ -73,22 +73,6 @@ A machine learning project that predicts air quality using environmental polluta
 A deep learning NLP project that predicts the next word based on a sequence of previous words.
 
 **Tech Stack:** Python · TensorFlow/Keras · NLP · LSTM
-
----
-
-## 📚 Currently Learning
-
-- React.js & modern frontend development
-- Backend development & REST API design
-- Data Structures & Algorithms using Python
-- Machine Learning & Deep Learning
-- Generative AI
-
----
-
-## 🤝 Connect With Me
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ummermemon)
 
 ---
 
